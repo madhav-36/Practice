@@ -3,7 +3,7 @@ passkey = "python123"
 count = 0
 while True:       
   password = input("enter password : ")
-  if  passkey == "password":  
+  if  passkey == password:  
     print("login sucess")
     break
   else:
