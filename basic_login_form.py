@@ -1,8 +1,9 @@
+#basic login_form using conditional and looping statements
 passkey = "python123"
 count = 0
-while True:
+while True:       
   password = input("enter password : ")
-  if  passkey == "password":
+  if  passkey == "password":  
     print("login sucess")
     break
   else:
