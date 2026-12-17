@@ -1,2 +1,2 @@
-# python
-basic of python
+# Practice
+Python Developer
