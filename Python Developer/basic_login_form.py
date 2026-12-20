@@ -1,4 +1,4 @@
-#basic login_form using conditional and looping statments
+#basic login_form using conditional, looping and jumping statments
 passkey = "python123"
 count = 0
 while True:
